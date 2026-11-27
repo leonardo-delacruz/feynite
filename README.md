@@ -7,9 +7,9 @@ integrals in Euclidean kinematics.
 
 Finite numerators can be constructed from the algorithms described in the references
 
-- [Finite integrals from Feynman polytopes](https://arxiv.org/pdf/2311.16907)
+- [Finite integrals from Feynman polytopes](https://arxiv.org/pdf/2410.18014)
 
-- [Finite Feynman integrals](https://arxiv.org/pdf/2410.18014)
+- [Finite Feynman integrals](https://arxiv.org/pdf/2311.16907)
 
 
 The parametric tensor representation is based on Appendix A of the first reference. This package is based on the author’s Mathematica implementation,
